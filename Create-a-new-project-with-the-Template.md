@@ -19,5 +19,8 @@
 
     <img src="https://github.com/user-attachments/assets/9d252193-c1f0-415c-9a59-1a0ed7aae4d2" width="700">
 
+4. A new `.xpr` file is created under `vivado_gen/<name>.xpr`
+
+    <img src="https://github.com/user-attachments/assets/80530381-1156-4b3d-b17d-d8f47c1e30a0" width="700">
 
 
