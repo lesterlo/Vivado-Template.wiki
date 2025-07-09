@@ -53,5 +53,5 @@
 
 1. Select `Make External`, and design the connection on the Constraints file
 
-    <img src="https://github.com/user-attachments/assets/a068c5e1-2354-42fe-bb65-bf52e054db89" width="500"> 
+    <img src="https://github.com/user-attachments/assets/29ce1f26-50b7-4856-85eb-14d78c54db41" width="500"> 
 
