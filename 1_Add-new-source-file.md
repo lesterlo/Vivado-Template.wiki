@@ -18,8 +18,6 @@
 
     <img src="https://github.com/user-attachments/assets/4f2fc9ad-f302-4a61-80ea-0402fce1748e" width="700">
 
-
-
 # Add Constraints File
 
 1. Press `Add Sources` Button
@@ -62,3 +60,5 @@
     Put the file under `SourceData/BlockDesign`
 
     <img src="https://github.com/user-attachments/assets/822b5d1f-9e6f-464b-b8c5-5fec8e1265df" width="700"> 
+
+    Then Press `OK` button to save your block design
