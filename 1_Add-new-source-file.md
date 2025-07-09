@@ -48,3 +48,17 @@
 
 
 # Add Block Design
+
+1. Press `Create Block Design` Button
+
+    <img src="https://github.com/user-attachments/assets/f6c15464-d8a2-4799-81f3-ca493401f845" width="700"> 
+
+1. Press `Add Sources` Button
+
+    Give a Design name
+
+    <img src="https://github.com/user-attachments/assets/c9f88400-4c1a-4027-b0e4-10134f2bf964" width="500"> 
+
+    Put the file under `SourceData/BlockDesign`
+
+    <img src="https://github.com/user-attachments/assets/822b5d1f-9e6f-464b-b8c5-5fec8e1265df" width="700"> 
