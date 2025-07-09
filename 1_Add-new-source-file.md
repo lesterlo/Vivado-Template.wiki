@@ -22,5 +22,29 @@
 
 # Add Constraints File
 
+1. Press `Add Sources` Button
+
+    <img src="https://github.com/user-attachments/assets/8b03b91f-dbc9-405a-82ee-587ce39e0269" width="700"> 
+
+
+2. Select `Add or create constraints`
+
+    <img src="https://github.com/user-attachments/assets/52acc232-ccec-4ed5-b02c-3ec0ad0ded6b" width="700"> 
+
+3. Select `Create File`
+
+    Put the file under `SourceData/Constraints`
+
+    <img src="https://github.com/user-attachments/assets/d682d0d8-4a11-4b34-80d0-5e3f0efea900" width="700"> 
+
+
+    Give a file name
+
+    <img src="https://github.com/user-attachments/assets/a87eb3ff-958d-4aaa-9dd8-540424c7668d" width="700">
+
+    Then press `Finish` button
+
+    <img src="https://github.com/user-attachments/assets/5d0a47a9-42a9-4889-8105-731404e80c14" width="700">
+
 
 # Add Block Design
