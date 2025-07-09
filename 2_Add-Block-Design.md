@@ -1,0 +1,21 @@
+
+# Add Zynq Processor
+
+    1. Add Zynq MPSoC IP
+
+    <img src="https://github.com/user-attachments/assets/556162a6-8191-4c6c-b9a0-370b05ff1264" width="700"> 
+
+    
+    2. Run Design Automation
+
+    <img src="https://github.com/user-attachments/assets/3aa5e214-ae72-4b45-8779-b9b252679d59" width="700"> 
+
+    3. Press `OK` Button
+
+    <img src="https://github.com/user-attachments/assets/b587535c-02a5-4ac8-81af-544d5b6b09af" width="700"> 
+
+# Add I2C Coponent
+
+    1. Add IIC IP
+
+    <img src="https://github.com/user-attachments/assets/b2cb82f1-3cad-4c07-83b2-9b2feb77841c" width="700"> 
