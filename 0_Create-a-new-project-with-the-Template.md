@@ -1,5 +1,7 @@
 # Introduction
 
+# Open the project
+
 # Create a new project
 
 1. Initialize the project wizard
